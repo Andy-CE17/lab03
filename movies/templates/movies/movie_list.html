@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Películas</title>
+</head>
+<body>
+
+    <h1>Películas</h1>
+
+    {% for movie in movies %}
+        <ul>
+            <li>
+                <strong>{{ movie.title }}</strong><br>
+                Fecha de estreno: {{ movie.release_date }}<br>
+                {{ movie.description }}
+            </li>
+        </ul>
+    {% empty %}
+        <p>No hay películas</p>
+    {% endfor %}
+
+</body>
+</html>
